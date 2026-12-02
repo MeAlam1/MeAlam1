@@ -5,7 +5,7 @@
 
 <!-- Typing headline -->
 <p align="center">
-  <a href="https://mealam1.github.io/Portfolio/">
+  <a href="https://www.mealam.dev/">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F7A41D&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Aram;Minecraft+Modder;Unity+%26+C%23+Game+Developer;Kotlin+%2F+Java+Enthusiast" alt="Typing SVG" />
   </a>
 </p>
