@@ -13,12 +13,8 @@
 <!-- Contact badges -->
 <p align="center">
   <a href="https://mealam1.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-F7A41D?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:schonhagearam@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-  <a href="https://discord.com/users/397416283835990016"><img src="https://img.shields.io/badge/Discord-me__alam-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
   <a href="https://linkedin.com/in/aramschonhage"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
-
-<img align="center" width="300" src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="" />
 
 <br clear="center" />
 
